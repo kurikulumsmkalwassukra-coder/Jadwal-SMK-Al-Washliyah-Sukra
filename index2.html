@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Pelajaran SMK Al Washliyah Sukra 2026/2027</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+    
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f7f4;
+    }
+    
+    .font-arabic {
+      font-family: 'Amiri', serif;
+    }
+
+    /* Pengaturan Cetak Standar Landscape Normal */
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print { display: none !important; }
+      body { background: white !important; margin: 0 !important; padding: 0 !important; }
+      
+      @page {
+        size: landscape;
+        margin: 1cm;
+      }
+
+      #viewContainer {
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+
+      .page-break-inside-avoid {
+        page-break-inside: avoid;
+      }
+
+      .overflow-x-auto {
+        overflow: visible !important;
+      }
+    }
+  </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Header Utama -->
+  <header class="bg-emerald-900 text-white border-b-4 border-amber-400 shadow-xl no-print relative overflow-hidden">
+    <div class="absolute -right-10 -bottom-10 text-emerald-800/30 text-9xl font-arabic pointer-events-none select-none">
+      ﷽
+    </div>
+    
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4 relative z-10">
+      <div class="flex items-center gap-4 text-center md:text-left">
+        <img src="logo.png" alt="Logo SMK Al Washliyah Sukra" class="w-16 h-16 object-contain bg-white/10 p-1.5 rounded-2xl border border-amber-300/40 shadow-inner" onerror="this.src='https://via.placeholder.com/64?text=SMK'">
+        <div>
+          <div class="text-amber-300 font-arabic text-base tracking-wide mb-0.5">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+          <h1 class="text-2xl font-extrabold text-white tracking-tight">
+            SMK AL WASHLIYAH SUKRA
+          </h1>
+          <p class="text-amber-200 text-xs font-semibold">
+            Jadwal Pelajaran Semester I Tahun Ajaran 2026/2027
+          </p>
+        </div>
+      </div>
+
+      <!-- Tombol Unggah / Ganti XML -->
+      <label class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold px-4 py-2 rounded-xl shadow-lg transition duration-200 flex items-center gap-2 border border-amber-300 text-sm">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+        <span>Unggah / Ganti XML</span>
+        <input type="file" id="xmlFileInput" accept=".xml" class="hidden" onchange="handleFileUpload(event)">
+      </label>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 md:px-6 py-6 flex-grow w-full">
+
+    <!-- Indikator Memuat Data (Loading) -->
+    <div id="loadingPrompt" class="bg-white p-12 rounded-3xl shadow-sm text-center border border-emerald-200 max-w-xl mx-auto my-12">
+      <div class="animate-spin w-12 h-12 border-4 border-emerald-700 border-t-transparent rounded-full mx-auto mb-4"></div>
+      <h3 class="text-lg font-bold text-emerald-900 mb-1">Memuat Jadwal Pelajaran...</h3>
+      <p class="text-slate-500 text-xs">Membaca data jadwal resmi SMK Al Washliyah Sukra.</p>
+    </div>
+
+    <!-- Fallback & Drag-and-Drop Area Jika File Tidak Ditemukan -->
+    <div id="uploadPrompt" class="hidden bg-white p-8 md:p-12 rounded-3xl shadow-sm text-center border-2 border-dashed border-amber-400 max-w-2xl mx-auto my-12 transition-all"
+         ondragover="event.preventDefault(); this.classList.add('border-emerald-600', 'bg-emerald-50/50');"
+         onmouseleave="this.classList.remove('border-emerald-600', 'bg-emerald-50/50');"
+         ondrop="handleFileDrop(event)">
+      <div class="w-16 h-16 bg-amber-50 text-amber-700 rounded-full flex items-center justify-center mx-auto mb-4 border border-amber-200 text-2xl">
+        📁
+      </div>
+      <h3 class="text-xl font-bold text-slate-800 mb-2">Unggah File XML Jadwal</h3>
+      <p class="text-slate-600 text-sm mb-6">Seret dan lepaskan file XML jadwal Anda ke sini, atau pilih file dari komputer Anda.</p>
+      
+      <button onclick="document.getElementById('xmlFileInput').click()" class="bg-emerald-700 hover:bg-emerald-800 text-white px-6 py-2.5 rounded-xl font-bold text-sm shadow transition inline-flex items-center gap-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        Pilih File XML Manual
+      </button>
+    </div>
+
+    <!-- Main Content Dashboard -->
+    <div id="dashboardContent" class="hidden space-y-4">
+
+      <!-- Navigation & Filters -->
+      <div class="bg-white p-3.5 rounded-2xl shadow-sm border border-emerald-100 flex flex-col md:flex-row justify-between items-center gap-4 no-print">
+        <!-- Tab Buttons -->
+        <div class="flex flex-wrap gap-2 w-full md:w-auto">
+          <button onclick="switchTab('single-class')" id="tab-single-class" class="tab-btn px-3.5 py-2 rounded-xl font-semibold text-xs transition bg-emerald-700 text-white shadow-sm">
+            🏫 Jadwal Per Kelas
+          </button>
+          <button onclick="switchTab('single-teacher')" id="tab-single-teacher" class="tab-btn px-3.5 py-2 rounded-xl font-semibold text-xs transition bg-emerald-50 text-emerald-800 hover:bg-emerald-100">
+            👨‍🏫 Jadwal Per Guru
+          </button>
+          <button onclick="switchTab('all-days-combined')" id="tab-all-days-combined" class="tab-btn px-3.5 py-2 rounded-xl font-semibold text-xs transition bg-emerald-50 text-emerald-800 hover:bg-emerald-100">
+            📊 Rekap Semua Kelas
+          </button>
+          <button onclick="switchTab('all-teachers')" id="tab-all-teachers" class="tab-btn px-3.5 py-2 rounded-xl font-semibold text-xs transition bg-emerald-50 text-emerald-800 hover:bg-emerald-100">
+            📋 Rekap Ruang Mengajar Guru
+          </button>
+        </div>
+
+        <!-- Filter Controls -->
+        <div id="filterContainer" class="flex items-center gap-3 w-full md:w-auto justify-end">
+          <label id="filterLabel" class="text-xs font-bold text-emerald-900">Pilih:</label>
+          <select id="filterSelect" onchange="renderActiveView()" class="bg-slate-50 border border-emerald-300 text-slate-800 text-xs rounded-xl focus:ring-emerald-500 focus:border-emerald-500 p-2 min-w-[200px] font-semibold shadow-sm">
+          </select>
+          <button onclick="window.print()" class="bg-amber-500 hover:bg-amber-400 text-emerald-950 px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm">
+            🖨️ <span>Cetak (Landscape)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- View Container -->
+      <div id="viewContainer" class="bg-white rounded-2xl p-6 shadow-sm border border-emerald-100 min-h-[450px]">
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-emerald-950 text-emerald-300 text-center py-3 text-xs no-print mt-auto border-t border-emerald-800">
+    SMK Al Washliyah Sukra &copy; 2026/2027 • Sistem Informasi Jadwal Pelajaran
+  </footer>
+
+  <script>
+    let xmlData = { teachers: {}, classes: {}, subjects: {}, cards: [] };
+    let currentTab = 'single-class';
+
+    const dayNames = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat"];
+    
+    // Alokasi Waktu Jam Pelajaran & Istirahat
+    const timeSlots = [
+      { type: 'period', num: 0, label: 'Jam 0', time: '06.30 - 07.00', isZero: true },
+      { type: 'period', num: 1, label: 'Jam 1', time: '07.00 - 07.40' },
+      { type: 'period', num: 2, label: 'Jam 2', time: '07.40 - 08.20' },
+      { type: 'period', num: 3, label: 'Jam 3', time: '08.20 - 09.00' },
+      { type: 'period', num: 4, label: 'Jam 4', time: '09.00 - 09.40' },
+      { type: 'break', label: 'ISTIRAHAT I', time: '09.40 - 10.00' },
+      { type: 'period', num: 5, label: 'Jam 5', time: '10.00 - 10.40' },
+      { type: 'period', num: 6, label: 'Jam 6', time: '10.40 - 11.20' },
+      { type: 'period', num: 7, label: 'Jam 7', time: '11.20 - 12.00' },
+      { type: 'break', label: 'ISTIRAHAT II', time: '12.00 - 12.40' },
+      { type: 'period', num: 8, label: 'Jam 8', time: '12.40 - 13.20' },
+      { type: 'period', num: 9, label: 'Jam 9', time: '13.20 - 14.00' },
+      { type: 'period', num: 10, label: 'Jam 10', time: '14.00 - 14.40' }
+    ];
+
+    window.addEventListener('DOMContentLoaded', function() {
+      const savedXML = localStorage.getItem('uploaded_jadwal_xml');
+      if (savedXML) {
+        processXMLText(savedXML);
+      } else {
+        fetch('jadwal.xml')
+          .then(response => {
+            if (!response.ok) throw new Error('File XML tidak ditemukan.');
+            return response.text();
+          })
+          .then(xmlText => processXMLText(xmlText))
+          .catch(err => {
+            document.getElementById('loadingPrompt').classList.add('hidden');
+            document.getElementById('uploadPrompt').classList.remove('hidden');
+          });
+      }
+    });
+
+    function handleFileDrop(e) {
+      e.preventDefault();
+      e.currentTarget.classList.remove('border-emerald-600', 'bg-emerald-50/50');
+      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+        readAndProcessFile(e.dataTransfer.files[0]);
+      }
+    }
+
+    function handleFileUpload(e) {
+      const file = e.target.files[0];
+      if (file) readAndProcessFile(file);
+    }
+
+    function readAndProcessFile(file) {
+      if (!file.name.endsWith('.xml') && file.type !== "text/xml") {
+        alert("Harap unggah file berformat .xml!");
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const xmlText = e.target.result;
+        localStorage.setItem('uploaded_jadwal_xml', xmlText);
+        processXMLText(xmlText);
+      };
+      reader.readAsText(file);
+    }
+
+    function processXMLText(xmlText) {
+      parseXML(xmlText);
+      document.getElementById('loadingPrompt').classList.add('hidden');
+      document.getElementById('uploadPrompt').classList.add('hidden');
+      document.getElementById('dashboardContent').classList.remove('hidden');
+      switchTab(currentTab);
+    }
+
+    function getJamZeroLabel(dayIndex) {
+      switch(dayIndex) {
+        case 0: return "🇮🇩 Upacara";
+        case 1:
+        case 2:
+        case 3: return "🤲 Do'a Pagi";
+        case 4: return "📿 Ratib / Istighatsah";
+        default: return "🤲 Do'a Pagi";
+      }
+    }
+
+    const colorClasses = [
+      "bg-emerald-50 border-emerald-200 text-emerald-950",
+      "bg-amber-50 border-amber-200 text-amber-950",
+      "bg-teal-50 border-teal-200 text-teal-950",
+      "bg-sky-50 border-sky-200 text-sky-950",
+      "bg-lime-50 border-lime-200 text-lime-950",
+      "bg-yellow-50 border-yellow-200 text-yellow-950",
+      "bg-indigo-50 border-indigo-200 text-indigo-950",
+      "bg-cyan-50 border-cyan-200 text-cyan-950"
+    ];
+
+    function getSubjectColor(subjectId) {
+      if (!subjectId) return 'bg-slate-50 border-slate-200 text-slate-400';
+      let num = 0;
+      for (let i = 0; i < subjectId.length; i++) num += subjectId.charCodeAt(i);
+      return colorClasses[num % colorClasses.length];
+    }
+
+    // PARSER XML TANGGUH DENGAN MULTI-PERIOD DURATION EXPANSION
+    function parseXML(xmlText) {
+      const parser = new DOMParser();
+      const xml = parser.parseFromString(xmlText, "text/xml");
+
+      xmlData = { teachers: {}, classes: {}, subjects: {}, cards: [] };
+
+      // 1. Parse Guru
+      xml.querySelectorAll('teachers teacher').forEach(t => {
+        let rawName = t.getAttribute('name') || '';
+        let cleanName = rawName.replace(/TOHAS\.Sy/g, 'TOHA, S.Sy');
+        xmlData.teachers[t.getAttribute('id')] = {
+          name: cleanName,
+          short: t.getAttribute('short') || t.getAttribute('id')
+        };
+      });
+
+      // 2. Parse Kelas
+      xml.querySelectorAll('classes class').forEach(c => {
+        xmlData.classes[c.getAttribute('id')] = {
+          name: c.getAttribute('name')
+        };
+      });
+
+      // 3. Parse Mata Pelajaran
+      xml.querySelectorAll('subjects subject').forEach(s => {
+        xmlData.subjects[s.getAttribute('id')] = {
+          name: s.getAttribute('name'),
+          short: s.getAttribute('short') || s.getAttribute('id')
+        };
+      });
+
+      // 4. Map Lessons (Termasuk membaca atribut duration)
+      const lessonsMap = {};
+      xml.querySelectorAll('lessons lesson').forEach(l => {
+        const lessonId = l.getAttribute('id');
+        const classAttr = l.getAttribute('classids') || l.getAttribute('classid') || '';
+        const teacherAttr = l.getAttribute('teacherids') || l.getAttribute('teacherid') || '';
+        const subjectAttr = l.getAttribute('subjectid') || '';
+        const durationAttr = parseInt(l.getAttribute('duration') || l.getAttribute('periodspercard') || '1');
+
+        lessonsMap[lessonId] = {
+          subjectId: subjectAttr,
+          classIds: classAttr ? classAttr.split(',').filter(Boolean) : [],
+          teacherIds: teacherAttr ? teacherAttr.split(',').filter(Boolean) : [],
+          duration: isNaN(durationAttr) || durationAttr < 1 ? 1 : durationAttr
+        };
+      });
+
+      // 5. Parse Cards & Ekspansi Durasi Jam Pelajaran
+      xml.querySelectorAll('cards card').forEach(c => {
+        const lessonId = c.getAttribute('lessonid');
+        const lesson = lessonsMap[lessonId] || { subjectId: '', classIds: [], teacherIds: [], duration: 1 };
+
+        const cardClassAttr = c.getAttribute('classids') || c.getAttribute('classid');
+        const cardTeacherAttr = c.getAttribute('teacherids') || c.getAttribute('teacherid');
+        const cardSubjectAttr = c.getAttribute('subjectid');
+
+        const classIds = cardClassAttr ? cardClassAttr.split(',').filter(Boolean) : lesson.classIds;
+        const teacherIds = cardTeacherAttr ? cardTeacherAttr.split(',').filter(Boolean) : lesson.teacherIds;
+        const subjectId = cardSubjectAttr || lesson.subjectId;
+
+        const dayVal = parseInt(c.getAttribute('day'));
+        const periodVal = parseInt(c.getAttribute('period'));
+        const duration = parseInt(c.getAttribute('duration') || lesson.duration || 1);
+
+        // Jika 1 kartu memiliki durasi > 1 jam (misal 2 atau 3 jam berturut-turut), 
+        // duplikasikan kartu tersebut ke jam berikutnya agar tampilan jadwal terisi utuh.
+        for (let dur = 0; dur < duration; dur++) {
+          xmlData.cards.push({
+            day: dayVal,
+            period: periodVal + dur,
+            classIds: classIds,
+            teacherIds: teacherIds,
+            subjectId: subjectId
+          });
+        }
+      });
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.className = "tab-btn px-3.5 py-2 rounded-xl font-semibold text-xs transition bg-emerald-50 text-emerald-800 hover:bg-emerald-100";
+      });
+      const activeBtn = document.getElementById(`tab-${tab}`);
+      if (activeBtn) {
+        activeBtn.className = "tab-btn px-3.5 py-2 rounded-xl font-semibold text-xs transition bg-emerald-700 text-white shadow-sm";
+      }
+
+      const filterSelect = document.getElementById('filterSelect');
+      const filterContainer = document.getElementById('filterContainer');
+      filterSelect.innerHTML = '';
+
+      if (tab === 'single-class') {
+        filterContainer.style.display = 'flex';
+        document.getElementById('filterLabel').innerText = 'Pilih Kelas:';
+        Object.keys(xmlData.classes).forEach(id => {
+          filterSelect.innerHTML += `<option value="${id}">${xmlData.classes[id].name}</option>`;
+        });
+      } else if (tab === 'single-teacher') {
+        filterContainer.style.display = 'flex';
+        document.getElementById('filterLabel').innerText = 'Pilih Guru:';
+        Object.keys(xmlData.teachers).forEach(id => {
+          filterSelect.innerHTML += `<option value="${id}">[Kode ${xmlData.teachers[id].short}] - ${xmlData.teachers[id].name}</option>`;
+        });
+      } else if (tab === 'all-days-combined' || tab === 'all-teachers') {
+        filterContainer.style.display = 'flex';
+        document.getElementById('filterLabel').innerText = 'Pilih Hari:';
+        dayNames.forEach((day, idx) => {
+          filterSelect.innerHTML += `<option value="${idx}">${day}</option>`;
+        });
+      }
+
+      renderActiveView();
+    }
+
+    function renderActiveView() {
+      const container = document.getElementById('viewContainer');
+      const selectedValue = document.getElementById('filterSelect').value;
+
+      if (currentTab === 'single-class') {
+        container.innerHTML = renderGridMatrix('class', selectedValue);
+      } else if (currentTab === 'single-teacher') {
+        container.innerHTML = renderGridMatrix('teacher', selectedValue);
+      } else if (currentTab === 'all-days-combined') {
+        container.innerHTML = renderAllClassesRekap(parseInt(selectedValue));
+      } else if (currentTab === 'all-teachers') {
+        container.innerHTML = renderAllTeachersRekap(parseInt(selectedValue));
+      }
+    }
+
+    function getSchoolHeaderHTML() {
+      return `
+        <div class="bg-emerald-900 text-white p-4 rounded-2xl shadow-md border-b-4 border-amber-400 flex items-center justify-between gap-4 mb-5 relative overflow-hidden">
+          <div class="flex items-center gap-4 z-10">
+            <img src="logo.png" alt="Logo SMK Al Washliyah Sukra" class="w-16 h-16 object-contain bg-white/10 p-1.5 rounded-xl border border-amber-300/40 shadow-sm" onerror="this.src='https://via.placeholder.com/64?text=SMK'">
+            <div>
+              <div class="text-amber-300 font-arabic text-xs tracking-wide">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+              <h2 class="text-xl font-extrabold text-white tracking-wide uppercase leading-tight">SMK AL WASHLIYAH SUKRA</h2>
+              <h3 class="text-xs font-semibold text-amber-200">Jadwal Pelajaran Semester I Tahun Ajaran 2026/2027</h3>
+            </div>
+          </div>
+          <div class="text-right z-10 hidden sm:block">
+            <span class="text-xs text-emerald-200 font-semibold block">Kec. Sukra - Kab. Indramayu</span>
+            <span class="text-[10px] bg-amber-500 text-emerald-950 font-bold px-2 py-0.5 rounded inline-block mt-1 border border-amber-300">
+              Dokumen Resmi Sekolah
+            </span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderGridMatrix(type, targetId) {
+      if (!targetId) return `<div class="text-center py-12 text-slate-400">Pilih data untuk diperlihatkan</div>`;
+
+      const title = type === 'class' 
+        ? `JADWAL KELAS: <span class="text-emerald-700 font-extrabold">${xmlData.classes[targetId]?.name || ''}</span>`
+        : `JADWAL MENGAJAR GURU: <span class="text-emerald-700 font-extrabold">${xmlData.teachers[targetId]?.name || ''}</span> (Kode: ${xmlData.teachers[targetId]?.short || ''})`;
+
+      const grid = {};
+      for (let d = 0; d < 5; d++) {
+        grid[d] = {};
+        for (let p = 0; p <= 10; p++) grid[d][p] = [];
+      }
+
+      xmlData.cards.forEach(card => {
+        const match = type === 'class' 
+          ? card.classIds.includes(targetId) 
+          : card.teacherIds.includes(targetId);
+
+        if (match && grid[card.day] && grid[card.day][card.period] !== undefined) {
+          grid[card.day][card.period].push(card);
+        }
+      });
+
+      let html = getSchoolHeaderHTML();
+      html += `
+        <div class="mb-4 flex justify-between items-center bg-emerald-50/70 p-3 rounded-xl border border-emerald-200">
+          <h3 class="text-base font-bold text-emerald-950">${title}</h3>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full border-collapse border border-emerald-300 text-xs">
+            <thead>
+              <tr class="bg-emerald-800 text-white">
+                <th class="p-2.5 border border-emerald-700 text-center w-28">Waktu</th>
+                ${dayNames.map(day => `<th class="p-2.5 border border-emerald-700 text-center font-bold w-1/5">${day}</th>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+      `;
+
+      timeSlots.forEach(slot => {
+        if (slot.type === 'break') {
+          html += `
+            <tr class="bg-amber-100/80 text-amber-900 border-y-2 border-amber-300">
+              <td class="p-1.5 border border-emerald-200 text-center text-xs font-bold bg-amber-200/60">
+                ${slot.label}<br><span class="text-[10px] text-amber-800">${slot.time}</span>
+              </td>
+              <td colspan="5" class="p-1.5 border border-emerald-200 text-center text-xs tracking-wider font-extrabold text-emerald-900 bg-amber-50">
+                ☕ ${slot.label} (${slot.time}) 🤲
+              </td>
+            </tr>
+          `;
+        } else {
+          const p = slot.num;
+          html += `<tr class="hover:bg-emerald-50/30">
+            <td class="p-2 border border-emerald-200 text-center font-bold bg-emerald-50/50 text-emerald-900 text-xs">
+              ${slot.label}<br><span class="text-[10px] font-medium text-emerald-700">${slot.time}</span>
+            </td>`;
+
+          for (let d = 0; d < 5; d++) {
+            const items = grid[d][p];
+            
+            if (p === 0 && items.length === 0) {
+              const jamZeroText = getJamZeroLabel(d);
+              html += `
+                <td class="p-1.5 border border-emerald-200 align-middle text-center bg-emerald-50/40">
+                  <div class="py-1 px-2 rounded-lg border border-emerald-300/60 bg-emerald-100/50 text-emerald-900 text-xs font-bold">
+                    ${jamZeroText}
+                  </div>
+                </td>`;
+              continue;
+            }
+
+            if (items.length > 0) {
+              const item = items[0];
+              const subject = xmlData.subjects[item.subjectId]?.name || item.subjectId || 'Mata Pelajaran';
+              const subShort = xmlData.subjects[item.subjectId]?.short || '';
+              const subColor = getSubjectColor(item.subjectId);
+
+              const teacherNames = item.teacherIds.map(tId => xmlData.teachers[tId]?.name || tId).join(', ');
+              const teacherShorts = item.teacherIds.map(tId => xmlData.teachers[tId]?.short || tId).join('/');
+
+              const classNames = item.classIds.map(cId => xmlData.classes[cId]?.name || cId).join(', ');
+
+              const detail = type === 'class'
+                ? `Guru: <b>[${teacherShorts || '-'}]</b> ${teacherNames || '-'}`
+                : `Kelas: <b>${classNames || '-'}</b>`;
+
+              html += `
+                <td class="p-1.5 border border-emerald-200 align-top">
+                  <div class="p-2 rounded-xl border ${subColor} flex flex-col justify-between shadow-sm min-h-[50px]">
+                    <div class="font-bold text-xs leading-snug">${subject}</div>
+                    <div class="text-[11px] opacity-90 mt-1.5 font-medium border-t border-black/10 pt-1 flex justify-between items-center gap-1">
+                      <span class="truncate">${detail}</span>
+                      <span class="text-[9px] bg-white/80 px-1 py-0.5 rounded font-mono font-bold">${subShort}</span>
+                    </div>
+                  </div>
+                </td>`;
+            } else {
+              html += `<td class="p-2 border border-emerald-200 bg-slate-50/30 text-center text-slate-300 text-xs">-</td>`;
+            }
+          }
+          html += `</tr>`;
+        }
+      });
+
+      html += `</tbody></table></div>`;
+      return html;
+    }
+
+    function renderAllClassesRekap(selectedDay) {
+      const dayName = dayNames[selectedDay] || "Senin";
+      const jamZeroText = getJamZeroLabel(selectedDay);
+
+      let html = getSchoolHeaderHTML();
+      html += `
+        <div class="mb-4 bg-emerald-800 text-white p-3 rounded-xl flex flex-col sm:flex-row justify-between items-center gap-2">
+          <h3 class="font-bold text-sm md:text-base">REKAPITULASI JADWAL SEMUA KELAS — <span class="text-amber-300 uppercase">${dayName}</span></h3>
+          <span class="text-xs bg-emerald-900 px-3 py-1 rounded-lg border border-emerald-600 font-medium">Format Sel: [Kode Guru] Kode Mapel</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs border-collapse border border-emerald-300">
+            <thead>
+              <tr class="bg-emerald-800 text-white">
+                <th class="p-2 border border-emerald-700 text-left w-28 bg-emerald-800">Kelas</th>
+                ${timeSlots.map(s => {
+                  if (s.type === 'break') return `<th class="p-1 border border-emerald-700 text-center bg-amber-500 text-emerald-950 font-extrabold text-[10px]">${s.label}</th>`;
+                  return `<th class="p-1.5 border border-emerald-700 text-center min-w-[65px]">${s.label}<br><span class="text-[8.5px] text-emerald-200 font-normal">${s.time}</span></th>`;
+                }).join('')}
+              </tr>
+            </thead>
+            <tbody>
+      `;
+
+      Object.keys(xmlData.classes).forEach(classId => {
+        const className = xmlData.classes[classId].name;
+        html += `<tr class="hover:bg-emerald-50/40">
+          <td class="p-1.5 font-bold border border-emerald-200 text-emerald-950 bg-emerald-50 text-[11px]">${className}</td>`;
+
+        timeSlots.forEach(slot => {
+          if (slot.type === 'break') {
+            html += `<td class="p-1 border border-emerald-200 text-center bg-amber-100/60 text-amber-900 font-bold text-[10px]">☕</td>`;
+          } else {
+            const p = slot.num;
+            if (p === 0) {
+              html += `<td class="p-1 border border-emerald-200 text-center bg-emerald-50/80 text-emerald-900 font-bold text-[9.5px]">${jamZeroText}</td>`;
+            } else {
+              const card = xmlData.cards.find(c => c.classIds.includes(classId) && c.day === selectedDay && c.period === p);
+              if (card) {
+                const teacherCode = card.teacherIds.map(tId => xmlData.teachers[tId]?.short || tId).join('/');
+                const subjectShort = xmlData.subjects[card.subjectId]?.short || card.subjectId;
+                
+                html += `
+                  <td class="p-0.5 border border-emerald-200 text-center bg-white">
+                    <div class="p-1 rounded bg-emerald-100/90 border border-emerald-300">
+                      <span class="block font-black text-emerald-950 text-[11px]">[${teacherCode || '-'}]</span>
+                      <span class="block text-[9px] font-extrabold text-emerald-800 leading-none mt-0.5">${subjectShort || '-'}</span>
+                    </div>
+                  </td>`;
+              } else {
+                html += `<td class="p-1 border border-emerald-200 text-center text-slate-300 bg-slate-50/30 text-[10px]">-</td>`;
+              }
+            }
+          }
+        });
+
+        html += `</tr>`;
+      });
+
+      html += `</tbody></table></div>`;
+      html += renderCombinedLegends();
+
+      return html;
+    }
+
+    function renderAllTeachersRekap(selectedDay) {
+      const dayName = dayNames[selectedDay] || "Senin";
+      const jamZeroText = getJamZeroLabel(selectedDay);
+
+      let html = getSchoolHeaderHTML();
+      html += `
+        <div class="mb-4 flex flex-col sm:flex-row justify-between items-center bg-emerald-800 text-white p-3 rounded-xl gap-2">
+          <h3 class="text-sm md:text-base font-bold">REKAPITULASI RUANG MENGAJAR GURU — <span class="text-amber-300 uppercase">${dayName}</span></h3>
+          <span class="text-[11px] bg-emerald-900 px-3 py-1 rounded-lg border border-emerald-600 font-semibold">Format Sel: [Kode Mapel] Kelas</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs border-collapse border border-emerald-300">
+            <thead>
+              <tr class="bg-emerald-900 text-white">
+                <th class="p-2 border border-emerald-700 text-center w-12">Kode</th>
+                <th class="p-2 border border-emerald-700 text-left sticky left-0 bg-emerald-900 z-10 w-48">Nama Lengkap Guru</th>
+                ${timeSlots.map(s => {
+                  if (s.type === 'break') return `<th class="p-1 border border-emerald-700 text-center bg-amber-500 text-emerald-950 font-extrabold text-[10px]">${s.label}</th>`;
+                  return `<th class="p-1.5 border border-emerald-700 text-center min-w-[70px]">${s.label}<br><span class="text-[8.5px] text-emerald-200 font-normal">${s.time}</span></th>`;
+                }).join('')}
+              </tr>
+            </thead>
+            <tbody>
+      `;
+
+      Object.keys(xmlData.teachers).forEach(tId => {
+        const teacher = xmlData.teachers[tId];
+        html += `<tr class="hover:bg-emerald-50/40">
+          <td class="p-1.5 text-center font-bold border border-emerald-200 bg-emerald-100 text-emerald-950 text-[11px]">${teacher.short}</td>
+          <td class="p-1.5 font-bold border border-emerald-200 text-emerald-950 bg-emerald-50 sticky left-0 z-10 text-[11px] truncate max-w-[180px]">${teacher.name}</td>`;
+
+        timeSlots.forEach(slot => {
+          if (slot.type === 'break') {
+            html += `<td class="p-1 border border-emerald-200 text-center bg-amber-100/60 text-amber-900 font-bold text-[10px]">☕</td>`;
+          } else {
+            const p = slot.num;
+            if (p === 0) {
+              html += `<td class="p-1 border border-emerald-200 text-center bg-emerald-50/60 text-emerald-800 text-[9px] font-bold">${jamZeroText}</td>`;
+            } else {
+              const card = xmlData.cards.find(c => c.teacherIds.includes(tId) && c.day === selectedDay && c.period === p);
+              if (card) {
+                const classNames = card.classIds.map(cId => xmlData.classes[cId]?.name || cId).join(', ');
+                const subjectShort = xmlData.subjects[card.subjectId]?.short || card.subjectId;
+                
+                html += `
+                  <td class="p-0.5 border border-emerald-200 text-center bg-amber-50/60">
+                    <div class="p-1 rounded bg-amber-100 border border-amber-300">
+                      <span class="block font-black text-amber-950 text-[10px]">[${subjectShort || '-'}]</span>
+                      <span class="block text-[9.5px] font-extrabold text-emerald-900 leading-tight mt-0.5">${classNames || '-'}</span>
+                    </div>
+                  </td>`;
+              } else {
+                html += `<td class="p-1 border border-emerald-200 text-center text-slate-300 bg-slate-50/20 text-[10px]">-</td>`;
+              }
+            }
+          }
+        });
+
+        html += `</tr>`;
+      });
+
+      html += `</tbody></table></div>`;
+      html += renderCombinedLegends();
+      
+      return html;
+    }
+
+    function renderCombinedLegends() {
+      let html = `
+        <div class="mt-8 border-t-2 border-emerald-800 pt-6 space-y-6 page-break-inside-avoid">
+          <div>
+            <h4 class="font-bold text-emerald-900 text-sm mb-3 flex items-center gap-2">
+              <span>👨‍🏫 LEGENDA KODE GURU</span>
+            </h4>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 text-[11px]">
+      `;
+
+      Object.keys(xmlData.teachers).forEach(id => {
+        const t = xmlData.teachers[id];
+        html += `
+          <div class="flex items-center gap-2 p-2 rounded-lg bg-emerald-50 border border-emerald-200 shadow-sm">
+            <span class="w-7 h-7 flex items-center justify-center font-extrabold bg-emerald-800 text-white rounded text-xs shrink-0">${t.short}</span>
+            <span class="font-bold text-slate-800 truncate">${t.name}</span>
+          </div>
+        `;
+      });
+
+      html += `
+            </div>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-emerald-900 text-sm mb-3 flex items-center gap-2">
+              <span>📚 LEGENDA KODE MATA PELAJARAN</span>
+            </h4>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 text-[11px]">
+      `;
+
+      Object.keys(xmlData.subjects).forEach(id => {
+        const s = xmlData.subjects[id];
+        html += `
+          <div class="flex items-center gap-2 p-2 rounded-lg bg-amber-50 border border-amber-200 shadow-sm">
+            <span class="px-2 py-1 font-mono font-extrabold bg-amber-500 text-emerald-950 rounded text-xs shrink-0">${s.short}</span>
+            <span class="font-bold text-slate-800 truncate">${s.name}</span>
+          </div>
+        `;
+      });
+
+      html += `
+            </div>
+          </div>
+        </div>
+      `;
+      return html;
+    }
+  </script>
+</body>
+</html>

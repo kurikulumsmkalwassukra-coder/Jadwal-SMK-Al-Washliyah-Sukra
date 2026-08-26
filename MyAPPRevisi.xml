@@ -1,0 +1,655 @@
+<timetable importtype="database" options="idprefix:XML,groupstype1,decimalseparatordot" defaultexport="1">
+   <days options="canadd" columns="day,name,short">
+      <day name="Senin" short="Se" day="0"/>
+      <day name="Selasa" short="Se" day="1"/>
+      <day name="Rabu" short="Ra" day="2"/>
+      <day name="Kamis" short="Ka" day="3"/>
+      <day name="Jumat" short="Ju" day="4"/>
+   </days>
+   <periods options="canadd" columns="period,starttime,endtime">
+      <period period="0" starttime="6:30" endtime="7:00"/>
+      <period period="1" starttime="7:00" endtime="7:40"/>
+      <period period="2" starttime="7:40" endtime="8:20"/>
+      <period period="3" starttime="8:20" endtime="9:00"/>
+      <period period="4" starttime="9:00" endtime="9:40"/>
+      <period period="5" starttime="10:00" endtime="10:40"/>
+      <period period="6" starttime="10:40" endtime="11:20"/>
+      <period period="7" starttime="11:20" endtime="12:00"/>
+      <period period="8" starttime="12:40" endtime="13:20"/>
+      <period period="9" starttime="13:20" endtime="14:00"/>
+      <period period="10" starttime="14:00" endtime="14:40"/>
+   </periods>
+   <teachers options="canadd" columns="id,name,short,gender,color">
+      <teacher id="*1" name="ZIDNA ILMAM.Pd.I" short="1" gender="F" color="#FF0000"/>
+      <teacher id="*2" name="Dr. Zaenal Abidin, S.Ap.M.Si" short="2" gender="F" color="#00FF00"/>
+      <teacher id="*3" name="NURPANDI, S.Pd" short="3" gender="F" color="#0000FF"/>
+      <teacher id="*4" name="WESKORNI, S.Sos" short="4" gender="F" color="#FFCCFF"/>
+      <teacher id="*5" name="SODIKIN, S.Pd" short="5" gender="F" color="#FFFF66"/>
+      <teacher id="*6" name="ARI SANTOSO, S.Pd" short="10" gender="F" color="#FF6666"/>
+      <teacher id="*7" name="REIVA CHAINA, S.Pd" short="19" gender="F" color="#FFCC66"/>
+      <teacher id="*8" name="ADE FITRIYAH, S.Pd" short="18" gender="F" color="#00C0C8"/>
+      <teacher id="*9" name="AKHMAD LUKMAN HAKIM, S.Kep" short="23" gender="F" color="#66FFFF"/>
+      <teacher id="*10" name="RIDWAN ANDREAS, S.Pd" short="12" gender="F" color="#009933"/>
+      <teacher id="*11" name="DEWO RENALO P, S.Pd" short="9" gender="F" color="#DDFF97"/>
+      <teacher id="*12" name="YUNI FAJRI, S.Kep" short="6" gender="F" color="#669900"/>
+      <teacher id="*13" name="ARIF MUNANDAR, S.Kom" short="8" gender="F" color="#66FF66"/>
+      <teacher id="*14" name="H. ALI, S.Pd.I" short="7" gender="F" color="#FFFFCC"/>
+      <teacher id="*15" name="HASBY A WIBOWO, S.Kom" short="11" gender="F" color="#6666FF"/>
+      <teacher id="*16" name="NURFAJRIN TIKHOBI, S.Kom" short="20" gender="F" color="#993333"/>
+      <teacher id="*17" name="RIRI WIDIYANI PUTRI, A.Md.Keb" short="21" gender="F" color="#CCFFFF"/>
+      <teacher id="*18" name="LISA WATI KUSUMA, A.Md" short="13" gender="F" color="#33CC33"/>
+      <teacher id="*19" name="ARIS GINANJAR" short="14" gender="F" color="#99FF66"/>
+      <teacher id="*20" name="CASIM, S.Pd" short="15" gender="F" color="#3333FF"/>
+      <teacher id="*21" name="DESI RATNASARI, S.Pd" short="17" gender="F" color="#00CCFF"/>
+      <teacher id="*22" name="TOHAS.Sy" short="22" gender="F" color="#00CC00"/>
+      <teacher id="*23" name="DURSIN, S.Kom" short="24" gender="F" color="#808080"/>
+      <teacher id="*24" name="ALAN MAULANA, S.M" short="26" gender="F" color="#FFFF00"/>
+      <teacher id="*25" name="CARONDI, S.Pd" short="27" gender="F" color="#FF00FF"/>
+      <teacher id="*26" name="GERRY ARADEA, S.E" short="25" gender="F" color="#FF9966"/>
+   </teachers>
+   <classes options="canadd" columns="id,name,short,classroomids,teacherid">
+      <class id="*1" name="X ASKEP" short="X ASKEP" teacherid="" classroomids=""/>
+      <class id="*2" name="X TSM 1" short="X TSM 1" teacherid="" classroomids=""/>
+      <class id="*3" name="X TSM 2" short="X TSM 2" teacherid="" classroomids=""/>
+      <class id="*4" name="X TKJ 1" short="X TKJ 1" teacherid="" classroomids=""/>
+      <class id="*5" name="X TKJ 2" short="X TKJ 2" teacherid="" classroomids=""/>
+      <class id="*6" name="XI ASKEP" short="XI ASKEP" teacherid="" classroomids=""/>
+      <class id="*7" name="XI TSM 1" short="XI TSM 1" teacherid="" classroomids=""/>
+      <class id="*8" name="XI TSM 2" short="XI TSM 2" teacherid="" classroomids=""/>
+      <class id="*9" name="XI TKJ 1" short="XI TKJ 1" teacherid="" classroomids=""/>
+      <class id="*10" name="XI TKJ 2" short="XI TKJ 2" teacherid="" classroomids=""/>
+      <class id="*11" name="XII ASKEP" short="XII ASKEP" teacherid="" classroomids=""/>
+      <class id="*12" name="XII TSM 1" short="XII TSM 1" teacherid="" classroomids=""/>
+      <class id="*13" name="XII TSM 2" short="XII TSM 2" teacherid="" classroomids=""/>
+      <class id="*14" name="XII TKJ 1" short="XII TKJ 1" teacherid="" classroomids=""/>
+      <class id="*15" name="XII TKJ 2" short="XII TKJ 2" teacherid="" classroomids=""/>
+   </classes>
+   <subjects options="canadd" columns="id,name,short">
+      <subject id="*1" name="KE AL WASHLIYAHAN" short="AW"/>
+      <subject id="*2" name="BELAJAR BACA QURAN" short="BBQ"/>
+      <subject id="*3" name="PENDIDIKAN PANCASILA" short="PKN"/>
+      <subject id="*4" name="MATEMATIKA" short="MTK"/>
+      <subject id="*5" name="PENDIDIKAN JASMANI, OLAHRAGA, DAN KESEHATAN" short="PJOK"/>
+      <subject id="*6" name="SEJARAH" short="SEJ"/>
+      <subject id="*7" name="MATA PELAJARAN PILIHAN TSM" short="MAPIL TSM"/>
+      <subject id="*8" name="KONSENTRASI 1 TSM" short="K 1 TSM"/>
+      <subject id="*9" name="BAHASA INDONESIA" short="INDO"/>
+      <subject id="*10" name="MATA PELAJARAN PILIHAN TKJ" short="MAPIL TKJ"/>
+      <subject id="*11" name="SENI DAN BUDAYA" short="SBD"/>
+      <subject id="*12" name="PENDIDIKAN AGAMA ISLAM DAN BUDI PEKERTI" short="PAI"/>
+      <subject id="*13" name="BAHASA JEPANG" short="JPN"/>
+      <subject id="*14" name="KONSENTRASI 2 ASKEP" short="K 2 ASKEP"/>
+      <subject id="*15" name="BAHASA INGGRIS" short="ENG"/>
+      <subject id="*16" name="PROJEK ILMU PENGETAHUAN ALAM DAN SOSIAL" short="IPAS"/>
+      <subject id="*17" name="MATA PELAJARAN PILIHAN ASKEP" short="MAPIL ASKP"/>
+      <subject id="*18" name="DASAR - DASAR LAYANAN KESEHATAN" short="D ASKEP"/>
+      <subject id="*19" name="KONSENTRASI 1 ASKEP" short="K 1 ASKEP"/>
+      <subject id="*20" name="DASAR - DASAR 2 TKJ" short="D 2 TKJ"/>
+      <subject id="*21" name="KONSENTRASI 2 TKJ" short="K 2 TKJ"/>
+      <subject id="*22" name="DASAR - DASAR 3 TKJ" short="D 3 TKJ"/>
+      <subject id="*23" name="KONSENTRASI 3 TKJ" short="K 3 TKJ"/>
+      <subject id="*24" name="DASAR - DASAR 4 TKJ" short="D 4 TKJ"/>
+      <subject id="*25" name="KONSENTRASI 4 TKJ XII" short="K 4 TKJ 12"/>
+      <subject id="*26" name="KONSENTRASI 4 TKJ XI" short="K 4 TKJ 11"/>
+      <subject id="*27" name="INFORMATIKA" short="INFOR"/>
+      <subject id="*28" name="KONSENTRASI 3 ASKEP" short="K 3 ASKEP"/>
+      <subject id="*29" name="DASAR - DASAR 1 TSM" short="D 1 TSM"/>
+      <subject id="*30" name="KONSENTRASI 2 TSM" short="K 2 TSM"/>
+      <subject id="*31" name="KONSENTRASI 3 TSM" short="K 3 TSM"/>
+      <subject id="*32" name="DASAR - DASAR 2 TSM" short="D 2 TSM"/>
+      <subject id="*33" name="DASAR - DASAR 3 TSM" short="D 3 TSM"/>
+      <subject id="*34" name="KONSENTRASI 4 TSM" short="K 4 TSM"/>
+      <subject id="*35" name="TAHSIN" short="THSN"/>
+      <subject id="*36" name="DASAR - DASAR 1 TKJ" short="D 1 TKJ"/>
+      <subject id="*37" name="KONSENTRASI 1 TKJ" short="K 1 TKJ"/>
+      <subject id="*38" name="KREATIVITAS, INOVASI, DAN KEWIRAUSAHAAN" short="KIK"/>
+      <subject id="*39" name="DASAR-DASAR 4" short="D 4  TSM"/>
+   </subjects>
+   <classrooms options="canadd" columns="id,name,short"/>
+   <students options="canadd" columns="id,classid,name"/>
+   <groups options="canadd" columns="id,classid,name,entireclass,divisiontag,studentcount">
+      <group id="*1" name="Seluruh siswa" classid="*1" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*2" name="Grup 1" classid="*1" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*3" name="Grup 2" classid="*1" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*4" name="Grup Laki-laki 1" classid="*1" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*5" name="Perempuan" classid="*1" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*6" name="Seluruh siswa" classid="*2" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*7" name="Grup 1" classid="*2" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*8" name="Grup 2" classid="*2" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*9" name="Grup Laki-laki 1" classid="*2" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*10" name="Perempuan" classid="*2" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*11" name="Seluruh siswa" classid="*3" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*12" name="Grup 1" classid="*3" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*13" name="Grup 2" classid="*3" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*14" name="Grup Laki-laki 1" classid="*3" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*15" name="Perempuan" classid="*3" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*16" name="Seluruh siswa" classid="*4" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*17" name="Grup 1" classid="*4" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*18" name="Grup 2" classid="*4" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*19" name="Grup Laki-laki 1" classid="*4" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*20" name="Perempuan" classid="*4" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*21" name="Seluruh siswa" classid="*5" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*22" name="Grup 1" classid="*5" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*23" name="Grup 2" classid="*5" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*24" name="Grup Laki-laki 1" classid="*5" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*25" name="Perempuan" classid="*5" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*26" name="Seluruh siswa" classid="*6" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*27" name="Grup 1" classid="*6" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*28" name="Grup 2" classid="*6" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*29" name="Grup Laki-laki 1" classid="*6" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*30" name="Perempuan" classid="*6" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*31" name="Seluruh siswa" classid="*7" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*32" name="Grup 1" classid="*7" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*33" name="Grup 2" classid="*7" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*34" name="Grup Laki-laki 1" classid="*7" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*35" name="Perempuan" classid="*7" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*36" name="Seluruh siswa" classid="*8" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*37" name="Grup 1" classid="*8" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*38" name="Grup 2" classid="*8" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*39" name="Grup Laki-laki 1" classid="*8" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*40" name="Perempuan" classid="*8" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*41" name="Seluruh siswa" classid="*9" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*42" name="Grup 1" classid="*9" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*43" name="Grup 2" classid="*9" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*44" name="Grup Laki-laki 1" classid="*9" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*45" name="Perempuan" classid="*9" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*46" name="Seluruh siswa" classid="*10" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*47" name="Grup 1" classid="*10" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*48" name="Grup 2" classid="*10" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*49" name="Grup Laki-laki 1" classid="*10" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*50" name="Perempuan" classid="*10" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*51" name="Seluruh siswa" classid="*11" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*52" name="Grup 1" classid="*11" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*53" name="Grup 2" classid="*11" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*54" name="Grup Laki-laki 1" classid="*11" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*55" name="Perempuan" classid="*11" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*56" name="Seluruh siswa" classid="*12" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*57" name="Grup 1" classid="*12" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*58" name="Grup 2" classid="*12" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*59" name="Grup Laki-laki 1" classid="*12" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*60" name="Perempuan" classid="*12" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*61" name="Seluruh siswa" classid="*13" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*62" name="Grup 1" classid="*13" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*63" name="Grup 2" classid="*13" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*64" name="Grup Laki-laki 1" classid="*13" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*65" name="Perempuan" classid="*13" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*66" name="Seluruh siswa" classid="*14" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*67" name="Grup 1" classid="*14" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*68" name="Grup 2" classid="*14" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*69" name="Grup Laki-laki 1" classid="*14" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*70" name="Perempuan" classid="*14" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*71" name="Seluruh siswa" classid="*15" entireclass="1" divisiontag="0" studentcount=""/>
+      <group id="*72" name="Grup 1" classid="*15" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*73" name="Grup 2" classid="*15" entireclass="0" divisiontag="1" studentcount=""/>
+      <group id="*74" name="Grup Laki-laki 1" classid="*15" entireclass="0" divisiontag="2" studentcount=""/>
+      <group id="*75" name="Perempuan" classid="*15" entireclass="0" divisiontag="2" studentcount=""/>
+   </groups>
+   <lessons options="canadd" columns="id,subjectid,classids,groupids,studentids,teacherids,classroomids,periodspercard,periodsperweek,weeks">
+      <lesson id="*1" classids="*1" subjectid="*1" periodspercard="2" periodsperweek="2.0" teacherids="*1" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*2" classids="*2" subjectid="*1" periodspercard="2" periodsperweek="2.0" teacherids="*1" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*3" classids="*4" subjectid="*1" periodspercard="2" periodsperweek="2.0" teacherids="*1" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*4" classids="*3" subjectid="*1" periodspercard="2" periodsperweek="2.0" teacherids="*1" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*5" classids="*5" subjectid="*1" periodspercard="2" periodsperweek="2.0" teacherids="*1" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*6" classids="*11" subjectid="*2" periodspercard="2" periodsperweek="2.0" teacherids="*1" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*7" classids="*2" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*8" classids="*3" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*9" classids="*6" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*10" classids="*7" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*11" classids="*8" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*12" classids="*9" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*13" classids="*10" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*14" classids="*11" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*15" classids="*12" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*16" classids="*13" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*17" classids="*14" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*18" classids="*15" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*2" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*19" classids="*11" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*3" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*20" classids="*6" subjectid="*5" periodspercard="2" periodsperweek="2.0" teacherids="*4" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*21" classids="*7" subjectid="*5" periodspercard="2" periodsperweek="2.0" teacherids="*4" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*22" classids="*8" subjectid="*5" periodspercard="2" periodsperweek="2.0" teacherids="*4" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*23" classids="*9" subjectid="*5" periodspercard="2" periodsperweek="2.0" teacherids="*4" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*24" classids="*10" subjectid="*5" periodspercard="2" periodsperweek="2.0" teacherids="*4" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*25" classids="*1" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*5" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*26" classids="*2" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*5" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*27" classids="*3" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*5" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*28" classids="*4" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*5" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*29" classids="*5" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*5" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*30" classids="*7" subjectid="*7" periodspercard="4" periodsperweek="4.0" teacherids="*5" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*31" classids="*8" subjectid="*7" periodspercard="4" periodsperweek="4.0" teacherids="*5" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*32" classids="*12" subjectid="*7" periodspercard="3" periodsperweek="3.0" teacherids="*5" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*33" classids="*13" subjectid="*7" periodspercard="3" periodsperweek="3.0" teacherids="*5" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*34" classids="*12" subjectid="*8" periodspercard="3" periodsperweek="6.0" teacherids="*5" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*35" classids="*13" subjectid="*8" periodspercard="3" periodsperweek="6.0" teacherids="*5" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*36" classids="*6" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*37" classids="*7" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*38" classids="*8" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*39" classids="*10" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*40" classids="*9" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*41" classids="*11" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*42" classids="*12" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*43" classids="*13" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*44" classids="*14" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*45" classids="*15" subjectid="*9" periodspercard="3" periodsperweek="3.0" teacherids="*6" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*46" classids="*1" subjectid="*9" periodspercard="4" periodsperweek="4.0" teacherids="*7" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*47" classids="*2" subjectid="*9" periodspercard="4" periodsperweek="4.0" teacherids="*7" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*48" classids="*3" subjectid="*9" periodspercard="4" periodsperweek="4.0" teacherids="*7" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*49" classids="*4" subjectid="*9" periodspercard="4" periodsperweek="4.0" teacherids="*7" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*50" classids="*5" subjectid="*9" periodspercard="4" periodsperweek="4.0" teacherids="*7" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*51" classids="*1" subjectid="*11" periodspercard="2" periodsperweek="2.0" teacherids="*7" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*52" classids="*2" subjectid="*11" periodspercard="2" periodsperweek="2.0" teacherids="*7" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*53" classids="*3" subjectid="*11" periodspercard="2" periodsperweek="2.0" teacherids="*7" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*54" classids="*4" subjectid="*11" periodspercard="2" periodsperweek="2.0" teacherids="*7" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*55" classids="*5" subjectid="*11" periodspercard="2" periodsperweek="2.0" teacherids="*7" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*56" classids="*1" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*57" classids="*2" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*58" classids="*3" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*59" classids="*4" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*60" classids="*5" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*61" classids="*6" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*62" classids="*8" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*63" classids="*9" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*64" classids="*10" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*65" classids="*11" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*66" classids="*12" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*67" classids="*13" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*68" classids="*14" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*69" classids="*15" subjectid="*12" periodspercard="3" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*70" classids="*11" subjectid="*13" periodspercard="2" periodsperweek="2.0" teacherids="*9" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*71" classids="*12" subjectid="*13" periodspercard="2" periodsperweek="2.0" teacherids="*9" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*72" classids="*13" subjectid="*13" periodspercard="2" periodsperweek="2.0" teacherids="*9" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*73" classids="*14" subjectid="*13" periodspercard="2" periodsperweek="2.0" teacherids="*9" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*74" classids="*15" subjectid="*13" periodspercard="2" periodsperweek="2.0" teacherids="*9" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*75" classids="*6" subjectid="*14" periodspercard="3" periodsperweek="6.0" teacherids="*9" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*76" classids="*11" subjectid="*14" periodspercard="3" periodsperweek="3.0" teacherids="*9" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*77" classids="*11" subjectid="*14" periodspercard="4" periodsperweek="4.0" teacherids="*9" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*78" classids="*6" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*79" classids="*7" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*80" classids="*8" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*81" classids="*9" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*82" classids="*10" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*83" classids="*11" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*84" classids="*12" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*85" classids="*13" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*86" classids="*15" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*87" classids="*6" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*88" classids="*7" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*89" classids="*8" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*90" classids="*9" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*91" classids="*10" subjectid="*6" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*92" classids="*11" subjectid="*19" periodspercard="3" periodsperweek="3.0" teacherids="*12" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*93" classids="*6" subjectid="*19" periodspercard="3" periodsperweek="6.0" teacherids="*12" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*94" classids="*4" subjectid="*20" periodspercard="2" periodsperweek="2.0" teacherids="*13" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*95" classids="*5" subjectid="*20" periodspercard="2" periodsperweek="2.0" teacherids="*13" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*96" classids="*9" subjectid="*21" periodspercard="5" periodsperweek="5.0" teacherids="*13" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*97" classids="*10" subjectid="*21" periodspercard="5" periodsperweek="5.0" teacherids="*13" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*98" classids="*4" subjectid="*22" periodspercard="3" periodsperweek="3.0" teacherids="*14" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*99" classids="*5" subjectid="*22" periodspercard="3" periodsperweek="3.0" teacherids="*14" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*100" classids="*9" subjectid="*23" periodspercard="5" periodsperweek="5.0" teacherids="*14" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*101" classids="*10" subjectid="*23" periodspercard="5" periodsperweek="5.0" teacherids="*14" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*102" classids="*14" subjectid="*23" periodspercard="5" periodsperweek="5.0" teacherids="*14" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*103" classids="*15" subjectid="*23" periodspercard="5" periodsperweek="5.0" teacherids="*14" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*104" classids="*4" subjectid="*24" periodspercard="4" periodsperweek="4.0" teacherids="*15" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*105" classids="*5" subjectid="*24" periodspercard="4" periodsperweek="4.0" teacherids="*15" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*106" classids="*9" subjectid="*10" periodspercard="4" periodsperweek="4.0" teacherids="*15" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*107" classids="*10" subjectid="*10" periodspercard="4" periodsperweek="4.0" teacherids="*15" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*108" classids="*1" subjectid="*27" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*109" classids="*2" subjectid="*27" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*110" classids="*3" subjectid="*27" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*111" classids="*4" subjectid="*27" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*112" classids="*5" subjectid="*27" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*113" classids="*9" subjectid="*26" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*114" classids="*10" subjectid="*26" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*115" classids="*14" subjectid="*10" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*116" classids="*15" subjectid="*10" periodspercard="3" periodsperweek="3.0" teacherids="*16" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*117" classids="*6" subjectid="*28" periodspercard="3" periodsperweek="6.0" teacherids="*17" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*118" classids="*11" subjectid="*28" periodspercard="3" periodsperweek="3.0" teacherids="*17" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*119" classids="*11" subjectid="*28" periodspercard="4" periodsperweek="4.0" teacherids="*17" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*120" classids="*6" subjectid="*17" periodspercard="4" periodsperweek="4.0" teacherids="*17" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*121" classids="*11" subjectid="*17" periodspercard="3" periodsperweek="3.0" teacherids="*17" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*122" classids="*1" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*18" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*123" classids="*2" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*18" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*124" classids="*3" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*18" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*125" classids="*4" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*18" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*126" classids="*5" subjectid="*15" periodspercard="4" periodsperweek="4.0" teacherids="*18" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*127" classids="*7" subjectid="*30" periodspercard="5" periodsperweek="5.0" teacherids="*19" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*128" classids="*8" subjectid="*30" periodspercard="5" periodsperweek="5.0" teacherids="*19" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*129" classids="*12" subjectid="*30" periodspercard="3" periodsperweek="6.0" teacherids="*19" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*130" classids="*13" subjectid="*30" periodspercard="3" periodsperweek="6.0" teacherids="*19" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*131" classids="*3" subjectid="*29" periodspercard="4" periodsperweek="4.0" teacherids="*19" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*132" classids="*2" subjectid="*29" periodspercard="4" periodsperweek="4.0" teacherids="*19" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*133" classids="*12" subjectid="*31" periodspercard="3" periodsperweek="6.0" teacherids="*20" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*134" classids="*13" subjectid="*31" periodspercard="3" periodsperweek="6.0" teacherids="*20" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*135" classids="*6" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*20" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*136" classids="*7" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*20" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*137" classids="*8" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*20" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*138" classids="*9" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*20" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*139" classids="*10" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*20" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*140" classids="*1" subjectid="*4" periodspercard="4" periodsperweek="4.0" teacherids="*21" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*141" classids="*2" subjectid="*4" periodspercard="4" periodsperweek="4.0" teacherids="*21" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*142" classids="*3" subjectid="*4" periodspercard="4" periodsperweek="4.0" teacherids="*21" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*143" classids="*4" subjectid="*4" periodspercard="4" periodsperweek="4.0" teacherids="*21" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*144" classids="*5" subjectid="*4" periodspercard="4" periodsperweek="4.0" teacherids="*21" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*145" classids="*12" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*21" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*146" classids="*13" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*21" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*147" classids="*14" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*21" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*148" classids="*15" subjectid="*4" periodspercard="3" periodsperweek="3.0" teacherids="*21" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*149" classids="*14" subjectid="*2" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*150" classids="*15" subjectid="*2" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*151" classids="*6" subjectid="*35" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*152" classids="*7" subjectid="*35" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*153" classids="*8" subjectid="*35" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*154" classids="*9" subjectid="*35" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*155" classids="*10" subjectid="*35" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*156" classids="*8" subjectid="*34" periodspercard="3" periodsperweek="3.0" teacherids="*22" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*157" classids="*12" subjectid="*34" periodspercard="3" periodsperweek="3.0" teacherids="*22" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*158" classids="*13" subjectid="*34" periodspercard="3" periodsperweek="3.0" teacherids="*22" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*159" classids="*4" subjectid="*36" periodspercard="3" periodsperweek="3.0" teacherids="*23" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*160" classids="*5" subjectid="*36" periodspercard="3" periodsperweek="3.0" teacherids="*23" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*161" classids="*9" subjectid="*37" periodspercard="5" periodsperweek="5.0" teacherids="*23" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*162" classids="*10" subjectid="*37" periodspercard="5" periodsperweek="5.0" teacherids="*23" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*163" classids="*14" subjectid="*37" periodspercard="5" periodsperweek="5.0" teacherids="*23" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*164" classids="*15" subjectid="*37" periodspercard="5" periodsperweek="5.0" teacherids="*23" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*165" classids="*6" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*24" classroomids="" groupids="*26" studentids="" weeks="1"/>
+      <lesson id="*166" classids="*7" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*24" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*167" classids="*8" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*24" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*168" classids="*9" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*24" classroomids="" groupids="*41" studentids="" weeks="1"/>
+      <lesson id="*169" classids="*10" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*24" classroomids="" groupids="*46" studentids="" weeks="1"/>
+      <lesson id="*170" classids="*1" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*24" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*171" classids="*4" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*24" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*172" classids="*5" subjectid="*3" periodspercard="2" periodsperweek="2.0" teacherids="*24" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*173" classids="*1" subjectid="*5" periodspercard="3" periodsperweek="3.0" teacherids="*25" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*174" classids="*2" subjectid="*5" periodspercard="3" periodsperweek="3.0" teacherids="*25" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*175" classids="*4" subjectid="*5" periodspercard="3" periodsperweek="3.0" teacherids="*25" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*176" classids="*3" subjectid="*5" periodspercard="3" periodsperweek="3.0" teacherids="*25" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*177" classids="*5" subjectid="*5" periodspercard="3" periodsperweek="3.0" teacherids="*25" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*178" classids="*11" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*26" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*179" classids="*12" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*26" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*180" classids="*13" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*26" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*181" classids="*14" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*26" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*182" classids="*15" subjectid="*38" periodspercard="3" periodsperweek="3.0" teacherids="*26" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*183" classids="*1" subjectid="*16" periodspercard="3" periodsperweek="3.0" teacherids="*11" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*184" classids="*1" subjectid="*16" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*185" classids="*2" subjectid="*16" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*186" classids="*2" subjectid="*16" periodspercard="3" periodsperweek="3.0" teacherids="*11" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*187" classids="*3" subjectid="*16" periodspercard="2" periodsperweek="2.0" teacherids="*11" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*188" classids="*3" subjectid="*16" periodspercard="3" periodsperweek="3.0" teacherids="*11" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*189" classids="*5" subjectid="*16" periodspercard="3" periodsperweek="3.0" teacherids="*25" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*190" classids="*5" subjectid="*16" periodspercard="2" periodsperweek="2.0" teacherids="*25" classroomids="" groupids="*21" studentids="" weeks="1"/>
+      <lesson id="*191" classids="*4" subjectid="*16" periodspercard="2" periodsperweek="2.0" teacherids="*25" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*192" classids="*4" subjectid="*16" periodspercard="3" periodsperweek="3.0" teacherids="*25" classroomids="" groupids="*16" studentids="" weeks="1"/>
+      <lesson id="*193" classids="*15" subjectid="*21" periodspercard="3" periodsperweek="6.0" teacherids="*13" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*194" classids="*14" subjectid="*21" periodspercard="3" periodsperweek="6.0" teacherids="*13" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*195" classids="*7" subjectid="*12" periodspercard="1" periodsperweek="3.0" teacherids="*8" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*196" classids="*14" subjectid="*15" periodspercard="2" periodsperweek="4.0" teacherids="*10" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*197" classids="*7" subjectid="*31" periodspercard="3" periodsperweek="3.0" teacherids="*20" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*198" classids="*7" subjectid="*31" periodspercard="2" periodsperweek="2.0" teacherids="*20" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*199" classids="*13" subjectid="*2" periodspercard="1" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*61" studentids="" weeks="1"/>
+      <lesson id="*200" classids="*12" subjectid="*2" periodspercard="1" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*56" studentids="" weeks="1"/>
+      <lesson id="*201" classids="*14" subjectid="*25" periodspercard="3" periodsperweek="3.0" teacherids="*15" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*202" classids="*15" subjectid="*25" periodspercard="3" periodsperweek="3.0" teacherids="*15" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*203" classids="*14" subjectid="*25" periodspercard="2" periodsperweek="2.0" teacherids="*15" classroomids="" groupids="*66" studentids="" weeks="1"/>
+      <lesson id="*204" classids="*15" subjectid="*25" periodspercard="2" periodsperweek="2.0" teacherids="*15" classroomids="" groupids="*71" studentids="" weeks="1"/>
+      <lesson id="*205" classids="*7" subjectid="*8" periodspercard="3" periodsperweek="3.0" teacherids="*5" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*206" classids="*8" subjectid="*8" periodspercard="3" periodsperweek="3.0" teacherids="*5" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*207" classids="*7" subjectid="*8" periodspercard="2" periodsperweek="2.0" teacherids="*5" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*208" classids="*8" subjectid="*8" periodspercard="2" periodsperweek="2.0" teacherids="*5" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*209" classids="*7" subjectid="*34" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*210" classids="*7" subjectid="*34" periodspercard="1" periodsperweek="1.0" teacherids="*22" classroomids="" groupids="*31" studentids="" weeks="1"/>
+      <lesson id="*211" classids="*11" subjectid="*19" periodspercard="4" periodsperweek="4.0" teacherids="*12" classroomids="" groupids="*51" studentids="" weeks="1"/>
+      <lesson id="*212" classids="*1" subjectid="*18" periodspercard="6" periodsperweek="6.0" teacherids="*12" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*213" classids="*1" subjectid="*18" periodspercard="2" periodsperweek="2.0" teacherids="*12" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*214" classids="*1" subjectid="*18" periodspercard="4" periodsperweek="4.0" teacherids="*12" classroomids="" groupids="*1" studentids="" weeks="1"/>
+      <lesson id="*215" classids="*8" subjectid="*31" periodspercard="2" periodsperweek="2.0" teacherids="*20" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*216" classids="*8" subjectid="*31" periodspercard="3" periodsperweek="3.0" teacherids="*20" classroomids="" groupids="*36" studentids="" weeks="1"/>
+      <lesson id="*217" classids="*2" subjectid="*39" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*218" classids="*3" subjectid="*39" periodspercard="2" periodsperweek="2.0" teacherids="*22" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*219" classids="*2" subjectid="*32" periodspercard="2" periodsperweek="2.0" teacherids="*19" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*220" classids="*3" subjectid="*32" periodspercard="2" periodsperweek="2.0" teacherids="*19" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*221" classids="*2" subjectid="*33" periodspercard="2" periodsperweek="2.0" teacherids="*20" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*222" classids="*2" subjectid="*33" periodspercard="2" periodsperweek="2.0" teacherids="*20" classroomids="" groupids="*6" studentids="" weeks="1"/>
+      <lesson id="*223" classids="*3" subjectid="*33" periodspercard="2" periodsperweek="2.0" teacherids="*20" classroomids="" groupids="*11" studentids="" weeks="1"/>
+      <lesson id="*224" classids="*3" subjectid="*33" periodspercard="2" periodsperweek="2.0" teacherids="*20" classroomids="" groupids="*11" studentids="" weeks="1"/>
+   </lessons>
+   <cards options="canadd" columns="lessonid,day,period,classroomids">
+      <card lessonid="*1" classroomids="" day="3" period="9"/>
+      <card lessonid="*2" classroomids="" day="2" period="9"/>
+      <card lessonid="*3" classroomids="" day="0" period="9"/>
+      <card lessonid="*4" classroomids="" day="0" period="1"/>
+      <card lessonid="*5" classroomids="" day="0" period="4"/>
+      <card lessonid="*6" classroomids="" day="3" period="7"/>
+      <card lessonid="*7" classroomids="" day="2" period="7"/>
+      <card lessonid="*8" classroomids="" day="4" period="3"/>
+      <card lessonid="*9" classroomids="" day="2" period="1"/>
+      <card lessonid="*10" classroomids="" day="4" period="1"/>
+      <card lessonid="*11" classroomids="" day="2" period="5"/>
+      <card lessonid="*12" classroomids="" day="4" period="5"/>
+      <card lessonid="*13" classroomids="" day="3" period="4"/>
+      <card lessonid="*14" classroomids="" day="3" period="9"/>
+      <card lessonid="*15" classroomids="" day="2" period="3"/>
+      <card lessonid="*16" classroomids="" day="3" period="1"/>
+      <card lessonid="*17" classroomids="" day="3" period="6"/>
+      <card lessonid="*18" classroomids="" day="2" period="9"/>
+      <card lessonid="*19" classroomids="" day="0" period="8"/>
+      <card lessonid="*20" classroomids="" day="2" period="9"/>
+      <card lessonid="*21" classroomids="" day="0" period="9"/>
+      <card lessonid="*22" classroomids="" day="3" period="9"/>
+      <card lessonid="*23" classroomids="" day="1" period="9"/>
+      <card lessonid="*24" classroomids="" day="1" period="7"/>
+      <card lessonid="*25" classroomids="" day="0" period="1"/>
+      <card lessonid="*26" classroomids="" day="1" period="4"/>
+      <card lessonid="*27" classroomids="" day="0" period="9"/>
+      <card lessonid="*28" classroomids="" day="0" period="3"/>
+      <card lessonid="*29" classroomids="" day="3" period="3"/>
+      <card lessonid="*30" classroomids="" day="0" period="5"/>
+      <card lessonid="*31" classroomids="" day="2" period="1"/>
+      <card lessonid="*32" classroomids="" day="3" period="5"/>
+      <card lessonid="*33" classroomids="" day="2" period="8"/>
+      <card lessonid="*34" classroomids="" day="4" period="1"/>
+      <card lessonid="*34" classroomids="" day="2" period="5"/>
+      <card lessonid="*35" classroomids="" day="1" period="1"/>
+      <card lessonid="*35" classroomids="" day="4" period="4"/>
+      <card lessonid="*36" classroomids="" day="3" period="1"/>
+      <card lessonid="*37" classroomids="" day="0" period="1"/>
+      <card lessonid="*38" classroomids="" day="0" period="8"/>
+      <card lessonid="*39" classroomids="" day="1" period="1"/>
+      <card lessonid="*40" classroomids="" day="2" period="8"/>
+      <card lessonid="*41" classroomids="" day="4" period="4"/>
+      <card lessonid="*42" classroomids="" day="1" period="8"/>
+      <card lessonid="*43" classroomids="" day="2" period="5"/>
+      <card lessonid="*44" classroomids="" day="4" period="1"/>
+      <card lessonid="*45" classroomids="" day="3" period="4"/>
+      <card lessonid="*46" classroomids="" day="1" period="1"/>
+      <card lessonid="*47" classroomids="" day="0" period="3"/>
+      <card lessonid="*48" classroomids="" day="2" period="1"/>
+      <card lessonid="*49" classroomids="" day="3" period="1"/>
+      <card lessonid="*50" classroomids="" day="4" period="1"/>
+      <card lessonid="*51" classroomids="" day="2" period="7"/>
+      <card lessonid="*52" classroomids="" day="1" period="6"/>
+      <card lessonid="*53" classroomids="" day="3" period="7"/>
+      <card lessonid="*54" classroomids="" day="3" period="5"/>
+      <card lessonid="*55" classroomids="" day="4" period="5"/>
+      <card lessonid="*56" classroomids="" day="4" period="1"/>
+      <card lessonid="*57" classroomids="" day="1" period="8"/>
+      <card lessonid="*58" classroomids="" day="2" period="5"/>
+      <card lessonid="*59" classroomids="" day="1" period="1"/>
+      <card lessonid="*60" classroomids="" day="2" period="8"/>
+      <card lessonid="*61" classroomids="" day="3" period="4"/>
+      <card lessonid="*62" classroomids="" day="4" period="4"/>
+      <card lessonid="*63" classroomids="" day="0" period="5"/>
+      <card lessonid="*64" classroomids="" day="1" period="4"/>
+      <card lessonid="*65" classroomids="" day="2" period="1"/>
+      <card lessonid="*66" classroomids="" day="0" period="8"/>
+      <card lessonid="*67" classroomids="" day="0" period="1"/>
+      <card lessonid="*68" classroomids="" day="3" period="8"/>
+      <card lessonid="*69" classroomids="" day="3" period="1"/>
+      <card lessonid="*70" classroomids="" day="1" period="1"/>
+      <card lessonid="*71" classroomids="" day="2" period="1"/>
+      <card lessonid="*72" classroomids="" day="3" period="6"/>
+      <card lessonid="*73" classroomids="" day="0" period="7"/>
+      <card lessonid="*74" classroomids="" day="1" period="9"/>
+      <card lessonid="*75" classroomids="" day="0" period="4"/>
+      <card lessonid="*75" classroomids="" day="4" period="1"/>
+      <card lessonid="*76" classroomids="" day="0" period="1"/>
+      <card lessonid="*77" classroomids="" day="1" period="3"/>
+      <card lessonid="*78" classroomids="" day="0" period="7"/>
+      <card lessonid="*79" classroomids="" day="3" period="3"/>
+      <card lessonid="*80" classroomids="" day="0" period="1"/>
+      <card lessonid="*81" classroomids="" day="4" period="1"/>
+      <card lessonid="*82" classroomids="" day="2" period="5"/>
+      <card lessonid="*83" classroomids="" day="1" period="7"/>
+      <card lessonid="*84" classroomids="" day="1" period="1"/>
+      <card lessonid="*85" classroomids="" day="2" period="1"/>
+      <card lessonid="*86" classroomids="" day="3" period="7"/>
+      <card lessonid="*87" classroomids="" day="3" period="9"/>
+      <card lessonid="*88" classroomids="" day="4" period="3"/>
+      <card lessonid="*89" classroomids="" day="2" period="7"/>
+      <card lessonid="*90" classroomids="" day="2" period="1"/>
+      <card lessonid="*91" classroomids="" day="1" period="9"/>
+      <card lessonid="*92" classroomids="" day="4" period="1"/>
+      <card lessonid="*93" classroomids="" day="4" period="4"/>
+      <card lessonid="*93" classroomids="" day="2" period="3"/>
+      <card lessonid="*94" classroomids="" day="3" period="9"/>
+      <card lessonid="*95" classroomids="" day="3" period="5"/>
+      <card lessonid="*96" classroomids="" day="1" period="1"/>
+      <card lessonid="*97" classroomids="" day="0" period="6"/>
+      <card lessonid="*98" classroomids="" day="4" period="1"/>
+      <card lessonid="*99" classroomids="" day="1" period="1"/>
+      <card lessonid="*100" classroomids="" day="2" period="3"/>
+      <card lessonid="*101" classroomids="" day="3" period="6"/>
+      <card lessonid="*102" classroomids="" day="1" period="6"/>
+      <card lessonid="*103" classroomids="" day="0" period="6"/>
+      <card lessonid="*104" classroomids="" day="0" period="5"/>
+      <card lessonid="*105" classroomids="" day="3" period="7"/>
+      <card lessonid="*106" classroomids="" day="0" period="1"/>
+      <card lessonid="*107" classroomids="" day="2" period="1"/>
+      <card lessonid="*108" classroomids="" day="4" period="4"/>
+      <card lessonid="*109" classroomids="" day="3" period="1"/>
+      <card lessonid="*110" classroomids="" day="2" period="8"/>
+      <card lessonid="*111" classroomids="" day="2" period="4"/>
+      <card lessonid="*112" classroomids="" day="0" period="6"/>
+      <card lessonid="*113" classroomids="" day="1" period="6"/>
+      <card lessonid="*114" classroomids="" day="4" period="1"/>
+      <card lessonid="*115" classroomids="" day="1" period="3"/>
+      <card lessonid="*116" classroomids="" day="0" period="1"/>
+      <card lessonid="*117" classroomids="" day="0" period="1"/>
+      <card lessonid="*117" classroomids="" day="1" period="1"/>
+      <card lessonid="*118" classroomids="" day="3" period="4"/>
+      <card lessonid="*119" classroomids="" day="0" period="4"/>
+      <card lessonid="*120" classroomids="" day="1" period="4"/>
+      <card lessonid="*121" classroomids="" day="2" period="4"/>
+      <card lessonid="*122" classroomids="" day="2" period="3"/>
+      <card lessonid="*123" classroomids="" day="3" period="7"/>
+      <card lessonid="*124" classroomids="" day="0" period="5"/>
+      <card lessonid="*125" classroomids="" day="2" period="7"/>
+      <card lessonid="*126" classroomids="" day="1" period="4"/>
+      <card lessonid="*127" classroomids="" day="2" period="6"/>
+      <card lessonid="*128" classroomids="" day="1" period="1"/>
+      <card lessonid="*129" classroomids="" day="3" period="8"/>
+      <card lessonid="*129" classroomids="" day="0" period="2"/>
+      <card lessonid="*130" classroomids="" day="3" period="3"/>
+      <card lessonid="*130" classroomids="" day="0" period="8"/>
+      <card lessonid="*131" classroomids="" day="1" period="7"/>
+      <card lessonid="*132" classroomids="" day="4" period="1"/>
+      <card lessonid="*133" classroomids="" day="1" period="5"/>
+      <card lessonid="*133" classroomids="" day="0" period="5"/>
+      <card lessonid="*134" classroomids="" day="4" period="1"/>
+      <card lessonid="*134" classroomids="" day="1" period="8"/>
+      <card lessonid="*135" classroomids="" day="2" period="6"/>
+      <card lessonid="*136" classroomids="" day="2" period="3"/>
+      <card lessonid="*137" classroomids="" day="3" period="3"/>
+      <card lessonid="*138" classroomids="" day="0" period="8"/>
+      <card lessonid="*139" classroomids="" day="4" period="4"/>
+      <card lessonid="*140" classroomids="" day="3" period="1"/>
+      <card lessonid="*141" classroomids="" day="0" period="7"/>
+      <card lessonid="*142" classroomids="" day="1" period="3"/>
+      <card lessonid="*143" classroomids="" day="1" period="7"/>
+      <card lessonid="*144" classroomids="" day="2" period="4"/>
+      <card lessonid="*145" classroomids="" day="4" period="4"/>
+      <card lessonid="*146" classroomids="" day="3" period="8"/>
+      <card lessonid="*147" classroomids="" day="0" period="4"/>
+      <card lessonid="*148" classroomids="" day="2" period="1"/>
+      <card lessonid="*149" classroomids="" day="0" period="9"/>
+      <card lessonid="*150" classroomids="" day="0" period="4"/>
+      <card lessonid="*151" classroomids="" day="3" period="7"/>
+      <card lessonid="*152" classroomids="" day="2" period="1"/>
+      <card lessonid="*153" classroomids="" day="1" period="9"/>
+      <card lessonid="*154" classroomids="" day="3" period="9"/>
+      <card lessonid="*155" classroomids="" day="2" period="9"/>
+      <card lessonid="*156" classroomids="" day="4" period="1"/>
+      <card lessonid="*157" classroomids="" day="3" period="1"/>
+      <card lessonid="*158" classroomids="" day="1" period="5"/>
+      <card lessonid="*159" classroomids="" day="2" period="1"/>
+      <card lessonid="*160" classroomids="" day="1" period="8"/>
+      <card lessonid="*161" classroomids="" day="3" period="1"/>
+      <card lessonid="*162" classroomids="" day="0" period="1"/>
+      <card lessonid="*163" classroomids="" day="2" period="4"/>
+      <card lessonid="*164" classroomids="" day="1" period="1"/>
+      <card lessonid="*165" classroomids="" day="1" period="8"/>
+      <card lessonid="*166" classroomids="" day="1" period="4"/>
+      <card lessonid="*167" classroomids="" day="0" period="5"/>
+      <card lessonid="*168" classroomids="" day="3" period="6"/>
+      <card lessonid="*169" classroomids="" day="3" period="1"/>
+      <card lessonid="*170" classroomids="" day="2" period="1"/>
+      <card lessonid="*171" classroomids="" day="0" period="1"/>
+      <card lessonid="*172" classroomids="" day="0" period="9"/>
+      <card lessonid="*173" classroomids="" day="0" period="5"/>
+      <card lessonid="*174" classroomids="" day="1" period="1"/>
+      <card lessonid="*175" classroomids="" day="4" period="4"/>
+      <card lessonid="*176" classroomids="" day="3" period="4"/>
+      <card lessonid="*177" classroomids="" day="2" period="1"/>
+      <card lessonid="*178" classroomids="" day="3" period="1"/>
+      <card lessonid="*179" classroomids="" day="2" period="8"/>
+      <card lessonid="*180" classroomids="" day="0" period="4"/>
+      <card lessonid="*181" classroomids="" day="0" period="1"/>
+      <card lessonid="*182" classroomids="" day="1" period="6"/>
+      <card lessonid="*183" classroomids="" day="0" period="8"/>
+      <card lessonid="*184" classroomids="" day="2" period="9"/>
+      <card lessonid="*185" classroomids="" day="4" period="5"/>
+      <card lessonid="*186" classroomids="" day="3" period="4"/>
+      <card lessonid="*187" classroomids="" day="4" period="1"/>
+      <card lessonid="*188" classroomids="" day="3" period="1"/>
+      <card lessonid="*189" classroomids="" day="0" period="1"/>
+      <card lessonid="*190" classroomids="" day="3" period="1"/>
+      <card lessonid="*191" classroomids="" day="3" period="7"/>
+      <card lessonid="*192" classroomids="" day="1" period="4"/>
+      <card lessonid="*193" classroomids="" day="4" period="1"/>
+      <card lessonid="*193" classroomids="" day="2" period="4"/>
+      <card lessonid="*194" classroomids="" day="2" period="1"/>
+      <card lessonid="*194" classroomids="" day="4" period="4"/>
+      <card lessonid="*195" classroomids="" day="1" period="7"/>
+      <card lessonid="*195" classroomids="" day="3" period="7"/>
+      <card lessonid="*195" classroomids="" day="0" period="4"/>
+      <card lessonid="*196" classroomids="" day="2" period="9"/>
+      <card lessonid="*196" classroomids="" day="3" period="1"/>
+      <card lessonid="*197" classroomids="" day="1" period="1"/>
+      <card lessonid="*198" classroomids="" day="3" period="1"/>
+      <card lessonid="*199" classroomids="" day="1" period="4"/>
+      <card lessonid="*199" classroomids="" day="0" period="7"/>
+      <card lessonid="*200" classroomids="" day="3" period="4"/>
+      <card lessonid="*200" classroomids="" day="0" period="1"/>
+      <card lessonid="*201" classroomids="" day="3" period="3"/>
+      <card lessonid="*202" classroomids="" day="4" period="4"/>
+      <card lessonid="*203" classroomids="" day="1" period="1"/>
+      <card lessonid="*204" classroomids="" day="2" period="7"/>
+      <card lessonid="*205" classroomids="" day="3" period="8"/>
+      <card lessonid="*206" classroomids="" day="1" period="6"/>
+      <card lessonid="*207" classroomids="" day="1" period="9"/>
+      <card lessonid="*208" classroomids="" day="3" period="1"/>
+      <card lessonid="*209" classroomids="" day="4" period="5"/>
+      <card lessonid="*210" classroomids="" day="1" period="8"/>
+      <card lessonid="*211" classroomids="" day="2" period="7"/>
+      <card lessonid="*212" classroomids="" day="1" period="5"/>
+      <card lessonid="*213" classroomids="" day="0" period="3"/>
+      <card lessonid="*214" classroomids="" day="3" period="5"/>
+      <card lessonid="*215" classroomids="" day="2" period="9"/>
+      <card lessonid="*216" classroomids="" day="3" period="6"/>
+      <card lessonid="*217" classroomids="" day="2" period="5"/>
+      <card lessonid="*218" classroomids="" day="1" period="1"/>
+      <card lessonid="*219" classroomids="" day="2" period="3"/>
+      <card lessonid="*220" classroomids="" day="4" period="5"/>
+      <card lessonid="*221" classroomids="" day="0" period="1"/>
+      <card lessonid="*222" classroomids="" day="2" period="1"/>
+      <card lessonid="*223" classroomids="" day="0" period="3"/>
+      <card lessonid="*224" classroomids="" day="3" period="9"/>
+   </cards>
+</timetable>
